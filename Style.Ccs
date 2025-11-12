@@ -1,0 +1,34 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #e6e0f8;
+  color: #333;
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  color: #6a1b9a;
+}
+
+nav button {
+  margin: 10px;
+  padding: 10px 20px;
+  background-color: #ba68c8;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.seccion {
+  margin-top: 20px;
+}
+
+.oculto {
+  display: none;
+}
+
+#info-provincia {
+  margin-top: 15px;
+  font-weight: bold;
+}

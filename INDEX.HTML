@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Argentina en Modo Mapa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Argentina en Modo Mapa</h1>
+    <p>Explorá las provincias y capitales de nuestro país</p>
+  </header>
+
+  <nav>
+    <button onclick="mostrarSeccion('mapa')">🗺️ Mapa</button>
+    <button onclick="mostrarSeccion('teoria')">📘 Teoría</button>
+    <button onclick="mostrarSeccion('lista')">📋 Provincias</button>
+  </nav>
+
+  <main>
+    <section id="mapa" class="seccion">
+      <h2>Mapa Interactivo</h2>
+      <img src="mapa-argentina.png" alt="Mapa de Argentina" usemap="#mapaarg">
+      <map name="mapaarg">
+        <area shape="poly" coords="..." alt="Salta" onclick="mostrarInfo('Salta', 'Salta')">
+        <!-- Repetir para cada provincia -->
+      </map>
+      <div id="info-provincia"></div>
+    </section>
+
+    <section id="teoria" class="seccion oculto">
+      <h2>¿Qué es la División Política?</h2>
+      <p>Argentina está organizada en 23 provincias y una Ciudad Autónoma...</p>
+      <button onclick="leerTexto(this.previousElementSibling.textContent)">🔊 Escuchar</button>
+    </section>
+
+    <section id="lista" class="seccion oculto">
+      <h2>Provincias y Capitales</h2>
+      <ul id="lista-provincias"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
